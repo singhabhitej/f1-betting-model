@@ -1,7 +1,7 @@
 {
-  "air_temp_c": 13.2,
-  "rain_prob": 0.04,
-  "wind_kph": 9.3,
-  "humidity": 0.73,
-  "track_temp_c": 21.12
+  "air_temp_c": 8.3,
+  "rain_prob": 0.16,
+  "wind_kph": 5.4,
+  "humidity": 0.88,
+  "track_temp_c": 13.280000000000001
 }
